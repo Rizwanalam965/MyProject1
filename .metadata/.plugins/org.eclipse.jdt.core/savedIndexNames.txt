@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+E:\core_java\.metadata\.plugins\org.eclipse.jdt.core
+2065808553.index
+1865797976.index
+2253505691.index

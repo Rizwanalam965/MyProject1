@@ -1,0 +1,49 @@
+package NumberProgram;
+import java.util.Scanner;
+public class ArmStrongNumberInRange {
+
+	public static void main(String[] args){
+		Scanner sc=new Scanner(System.in);
+		System.out.println("ENter the starting point: ");
+		int start=sc.nextInt();
+		System.out.println("ENter the end point: ");
+		int end=sc.nextInt();
+		int count=0;
+		for(int i=start;i<=end;i++){
+			if(isArmstrong(i)){
+				System.out.print(i+" ");
+				count++;
+			}
+		}
+		System.out.println("\nTotal Such Numbers are: "+count);
+	}
+	public static boolean isArmstrong(int n){
+		int originalNum=n;
+		int count=getCount(n);
+		int sum=0;
+		while(n>0){
+			int rem=n%10;
+			sum=sum+getPower(rem, count);
+		n=n/10;
+		}
+	return sum==originalNum;
+	}
+	public static int getCount(int n){
+		int count=0;
+		while(n>0){
+			count++;
+		n=n/10;
+		}
+	return count;
+	}
+	public static int getPower(int a, int b){
+		if(a==1)
+			return 1;
+		int pow=1;
+		for(int i=1;i<=b;i++){
+			pow=pow*a;
+		}
+	return pow;
+	}
+}
+
