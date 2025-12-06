@@ -2,7 +2,6 @@ package Interface;
 
 public   class BookEditor implements Book {
 
-        
 
     @Override
     public void read(){

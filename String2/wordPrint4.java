@@ -1,7 +1,7 @@
 package String2;
 
 public class wordPrint4 {
-     public static void main(String[] args) {
+    public static void main(String[] args) {
         String s = "  Mohan is here  ";
         wordPrint(s);
     }

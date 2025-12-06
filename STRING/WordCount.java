@@ -7,6 +7,6 @@ public class WordCount {
     }
 
     public static int getWordCount(String s1){
-        return s.trim().split("s\").length;
+        return s1.trim().split("s\\+").length;
     }
 }

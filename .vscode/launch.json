@@ -1,0 +1,3507 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "InterfaceDemo",
+            "request": "launch",
+            "mainClass": "Interface.InterfaceDemo",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "DriverD",
+            "request": "launch",
+            "mainClass": "Inheritance.DriverD",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Student",
+            "request": "launch",
+            "mainClass": "Interface.Student",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "StudentDriver",
+            "request": "launch",
+            "mainClass": "Interface.StudentDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EmployDriver",
+            "request": "launch",
+            "mainClass": "Comparator.EmployDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "UniqueString",
+            "request": "launch",
+            "mainClass": "CollectionFramework.UniqueString",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "UniqueArray",
+            "request": "launch",
+            "mainClass": "CollectionFramework.UniqueArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "HumanDriver",
+            "request": "launch",
+            "mainClass": "Composition.HumanDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EmployDriver",
+            "request": "launch",
+            "mainClass": "Comparable.EmployDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2",
+            "request": "launch",
+            "mainClass": "Comparable.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1",
+            "request": "launch",
+            "mainClass": "Comparable.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Power",
+            "request": "launch",
+            "mainClass": "NumberProgram.Power",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Diamond",
+            "request": "launch",
+            "mainClass": "Pattern.Level6.Diamond",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Triangle",
+            "request": "launch",
+            "mainClass": "Pattern.Level6.Triangle",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ReverseTriangle",
+            "request": "launch",
+            "mainClass": "Pattern.Level6.ReverseTriangle",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Series2",
+            "request": "launch",
+            "mainClass": "NumberProgram.Series2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Series",
+            "request": "launch",
+            "mainClass": "NumberProgram.Series",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MergedArray",
+            "request": "launch",
+            "mainClass": "Arrays.MergedArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "BankDriver",
+            "request": "launch",
+            "mainClass": "Abstract.BankDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Car",
+            "request": "launch",
+            "mainClass": "Abstract.Car",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "First",
+            "request": "launch",
+            "mainClass": "Abstract.First",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "AdditionArray",
+            "request": "launch",
+            "mainClass": "AdditionArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Age",
+            "request": "launch",
+            "mainClass": "Age",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ArmStrongNumber",
+            "request": "launch",
+            "mainClass": "ArmStrongNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "BiggestAndSecondBiggest25",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.BiggestAndSecondBiggest25",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountAllPrime6",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.CountAllPrime6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountPrintEvenStringChar2",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.CountPrintEvenStringChar2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "DiffOfBiggestAndSmallest1",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.DiffOfBiggestAndSmallest1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EndAccessElement",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.EndAccessElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FindBiggestAndSmallestAndDiff",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.FindBiggestAndSmallestAndDiff",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FrequencyDuplicate34",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.FrequencyDuplicate34",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FrequencyEven35",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.FrequencyEven35",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FrequencyUnique32",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.FrequencyUnique32",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FrequencyUniqueAtOnce33",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.FrequencyUniqueAtOnce33",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FrequencyZeroToHun29",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.FrequencyZeroToHun29",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InsertElement19",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.InsertElement19",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MergeArray12",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.MergeArray12",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MinAndSecondMin27",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.MinAndSecondMin27",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "NthTermFibonacci11",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.NthTermFibonacci11",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pelindrome",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.Pelindrome",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintAndCountAllElementBiggerAvgValue",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.PrintAndCountAllElementBiggerAvgValue",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintEvenElement",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.PrintEvenElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintLasgestStr3",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.PrintLasgestStr3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintReverseOrder4",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.PrintReverseOrder4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintSumAndAvg",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.PrintSumAndAvg",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RangePalindrome",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RangePalindrome",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RemoveDuplicates31",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RemoveDuplicates31",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RemoveIndex18",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RemoveIndex18",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Reverse1stHalf2ndHalf16",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.Reverse1stHalf2ndHalf16",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ReverseArray15",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.ReverseArray15",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RotateLeft23",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RotateLeft23",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RotateLeftK24",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RotateLeftK24",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RotateRigh20",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RotateRigh20",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RotateRightK21",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.RotateRightK21",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "StoreFibonacci10",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.StoreFibonacci10",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "StoreNPrime8",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.StoreNPrime8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SumElementDivByThree",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.SumElementDivByThree",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ZigZagMerge13",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayAssignment2.ZigZagMerge13",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Biggest",
+            "request": "launch",
+            "mainClass": "Arrays.BiggestAndSecondAndKth.Biggest",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "Arrays.BubbleSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CarDriver",
+            "request": "launch",
+            "mainClass": "Arrays.CarDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountAllEvenNum",
+            "request": "launch",
+            "mainClass": "Arrays.CountAllEvenNum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EvenAndOddWithoutCondition",
+            "request": "launch",
+            "mainClass": "Arrays.EvenAndOddWithoutCondition",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Frequency",
+            "request": "launch",
+            "mainClass": "Arrays.Frequency",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Frequency2",
+            "request": "launch",
+            "mainClass": "Arrays.Frequency2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InsertArray",
+            "request": "launch",
+            "mainClass": "Arrays.InsertArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InsertArray2",
+            "request": "launch",
+            "mainClass": "Arrays.InsertArray2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch",
+            "request": "launch",
+            "mainClass": "Arrays.LinearSearch",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Missing1stPositive",
+            "request": "launch",
+            "mainClass": "Arrays.Missing1stPositive",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintAndCountAllThreeDigitNum",
+            "request": "launch",
+            "mainClass": "Arrays.PrintAndCountAllThreeDigitNum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintEvenIndexElement",
+            "request": "launch",
+            "mainClass": "Arrays.PrintEvenIndexElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Prog1",
+            "request": "launch",
+            "mainClass": "Arrays.Prog1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2",
+            "request": "launch",
+            "mainClass": "Arrays.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3",
+            "request": "launch",
+            "mainClass": "Arrays.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SelectionSort",
+            "request": "launch",
+            "mainClass": "Arrays.SelectionSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SumAndAverage",
+            "request": "launch",
+            "mainClass": "Arrays.SumAndAverage",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SumTwoArray",
+            "request": "launch",
+            "mainClass": "Arrays.SumTwoArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "countFrequency",
+            "request": "launch",
+            "mainClass": "Arrays.countFrequency",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "getBiggestAndSecondBiggest",
+            "request": "launch",
+            "mainClass": "Arrays.getBiggestAndSecondBiggest",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "getFrequency",
+            "request": "launch",
+            "mainClass": "Arrays.getFrequency",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "insertElement",
+            "request": "launch",
+            "mainClass": "Arrays.insertElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "isPelindromic",
+            "request": "launch",
+            "mainClass": "Arrays.isPelindromic",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "isPrime",
+            "request": "launch",
+            "mainClass": "Arrays.isPrime",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "removeElement",
+            "request": "launch",
+            "mainClass": "Arrays.removeElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "reverseArray",
+            "request": "launch",
+            "mainClass": "Arrays.reverseArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "reverseArray2",
+            "request": "launch",
+            "mainClass": "Arrays.reverseArray2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "rorateRight",
+            "request": "launch",
+            "mainClass": "Arrays.rorateRight",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "rotateLeft",
+            "request": "launch",
+            "mainClass": "Arrays.rotateLeft",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "rotateLeftKthArray",
+            "request": "launch",
+            "mainClass": "Arrays.rotateLeftKthArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "rotateRightKth",
+            "request": "launch",
+            "mainClass": "Arrays.rotateRightKth",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "rotateRightRandom",
+            "request": "launch",
+            "mainClass": "Arrays.rotateRightRandom",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "sumofisPrime",
+            "request": "launch",
+            "mainClass": "Arrays.sumofisPrime",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CheckEvenOdd",
+            "request": "launch",
+            "mainClass": "Arrays2.CheckEvenOdd",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InsertInArray",
+            "request": "launch",
+            "mainClass": "Arrays2.InsertInArray",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintAndCountPrime",
+            "request": "launch",
+            "mainClass": "Arrays2.PrintAndCountPrime",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintCountAllEvenNum",
+            "request": "launch",
+            "mainClass": "Arrays2.PrintCountAllEvenNum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1",
+            "request": "launch",
+            "mainClass": "Arrays2.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(1)",
+            "request": "launch",
+            "mainClass": "Arrays2.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(1)",
+            "request": "launch",
+            "mainClass": "Arrays2.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4",
+            "request": "launch",
+            "mainClass": "Arrays2.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5",
+            "request": "launch",
+            "mainClass": "Arrays2.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6",
+            "request": "launch",
+            "mainClass": "Arrays2.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(1)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program10",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program10",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program11",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program11",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program12",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program12",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program13",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program13",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program14",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program14",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program15",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program15",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program16",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program16",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program17",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program17",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program18",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program18",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(2)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(2)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(1)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(1)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(1)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program8",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program9",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.BitwiseAssignment.Program9",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(2)",
+            "request": "launch",
+            "mainClass": "BitwiseOperator.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CabDriver",
+            "request": "launch",
+            "mainClass": "CabDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "GetSumofAllPrimenum",
+            "request": "launch",
+            "mainClass": "CollectionFramework.GetSumofAllPrimenum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "IterateCollection",
+            "request": "launch",
+            "mainClass": "CollectionFramework.IterateCollection",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintAllprimenAndCount",
+            "request": "launch",
+            "mainClass": "CollectionFramework.PrintAllprimenAndCount",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintEvenElement(1)",
+            "request": "launch",
+            "mainClass": "CollectionFramework.PrintEvenElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintOddElement",
+            "request": "launch",
+            "mainClass": "CollectionFramework.PrintOddElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintallInterge",
+            "request": "launch",
+            "mainClass": "CollectionFramework.PrintallInterge",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program",
+            "request": "launch",
+            "mainClass": "CollectionFramework.Program",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(3)",
+            "request": "launch",
+            "mainClass": "CollectionFramework.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(3)",
+            "request": "launch",
+            "mainClass": "CollectionFramework.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(2)",
+            "request": "launch",
+            "mainClass": "CollectionFramework.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(2)",
+            "request": "launch",
+            "mainClass": "CollectionFramework.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(2)",
+            "request": "launch",
+            "mainClass": "CollectionFramework.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "StoreAllPrimeNumUptoRange",
+            "request": "launch",
+            "mainClass": "CollectionFramework.StoreAllPrimeNumUptoRange",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CarDriver(1)",
+            "request": "launch",
+            "mainClass": "Constructor.CarDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "DefaultCon",
+            "request": "launch",
+            "mainClass": "Constructor.DefaultCon",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employ7",
+            "request": "launch",
+            "mainClass": "Constructor.Employ7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employe6",
+            "request": "launch",
+            "mainClass": "Constructor.Employe6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employee",
+            "request": "launch",
+            "mainClass": "Constructor.Employee",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employee2",
+            "request": "launch",
+            "mainClass": "Constructor.Employee2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employee3",
+            "request": "launch",
+            "mainClass": "Constructor.Employee3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employee4",
+            "request": "launch",
+            "mainClass": "Constructor.Employee4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employee5",
+            "request": "launch",
+            "mainClass": "Constructor.Employee5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FruitDriver",
+            "request": "launch",
+            "mainClass": "Constructor.FruitDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Student",
+            "request": "launch",
+            "mainClass": "Constructor.Student",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "Constructor.Test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo",
+            "request": "launch",
+            "mainClass": "Demo",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "DemoDriver",
+            "request": "launch",
+            "mainClass": "Encapsulation.DemoDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EmployDriver",
+            "request": "launch",
+            "mainClass": "Encapsulation.EmployDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employe2Driver",
+            "request": "launch",
+            "mainClass": "Encapsulation.Employe2Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Employee3Driver",
+            "request": "launch",
+            "mainClass": "Encapsulation.Employee3Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeDriver",
+            "request": "launch",
+            "mainClass": "Encapsulation.EmployeeDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "StuTest",
+            "request": "launch",
+            "mainClass": "Encapsulation.StuTest",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Student2Driver",
+            "request": "launch",
+            "mainClass": "Encapsulation.Student2Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "EqualOrNot",
+            "request": "launch",
+            "mainClass": "EqualOrNot",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Declarethrows",
+            "request": "launch",
+            "mainClass": "Exception.Declarethrows",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo(1)",
+            "request": "launch",
+            "mainClass": "Exception.Demo",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo2",
+            "request": "launch",
+            "mainClass": "Exception.Demo2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo3",
+            "request": "launch",
+            "mainClass": "Exception.Demo3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Interepted",
+            "request": "launch",
+            "mainClass": "Exception.Interepted",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Exception.Main",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Massage",
+            "request": "launch",
+            "mainClass": "Exception.Massage",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Nallpointer",
+            "request": "launch",
+            "mainClass": "Exception.Nallpointer",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test(1)",
+            "request": "launch",
+            "mainClass": "Exception.Test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test2",
+            "request": "launch",
+            "mainClass": "Exception.Test2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ThrowException",
+            "request": "launch",
+            "mainClass": "Exception.ThrowException",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "User",
+            "request": "launch",
+            "mainClass": "Exception.User",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "checked",
+            "request": "launch",
+            "mainClass": "Exception.checked",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Voting",
+            "request": "launch",
+            "mainClass": "Exception.customException.Voting",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "filenotfound",
+            "request": "launch",
+            "mainClass": "Exception.filenotfound",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "io",
+            "request": "launch",
+            "mainClass": "Exception.io",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "myprogram",
+            "request": "launch",
+            "mainClass": "Exception.myprogram",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "myprogram2",
+            "request": "launch",
+            "mainClass": "Exception.myprogram2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program",
+            "request": "launch",
+            "mainClass": "Exception.program",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Fibonacci",
+            "request": "launch",
+            "mainClass": "Fibonacci",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FibonacciBetween",
+            "request": "launch",
+            "mainClass": "Fibonacci.FibonacciBetween",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "NthTermRec",
+            "request": "launch",
+            "mainClass": "Fibonacci.NthTermRec",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(3)",
+            "request": "launch",
+            "mainClass": "Fibonacci.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(4)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program10(1)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program10",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program11(1)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program11",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program12(1)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program12",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(4)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(4)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(3)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(3)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(3)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7(1)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program8(1)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program9(1)",
+            "request": "launch",
+            "mainClass": "IncrementAndDecrement.Program9",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Indiadrive",
+            "request": "launch",
+            "mainClass": "Indiadrive",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "AnimalDriver",
+            "request": "launch",
+            "mainClass": "Inheritance.AnimalDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Dog2",
+            "request": "launch",
+            "mainClass": "Inheritance.Dog2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Laptop",
+            "request": "launch",
+            "mainClass": "Inheritance.Laptop",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "LgTV",
+            "request": "launch",
+            "mainClass": "Inheritance.LgTV",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MarutiCar2",
+            "request": "launch",
+            "mainClass": "Inheritance.MarutiCar2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Minicab",
+            "request": "launch",
+            "mainClass": "Inheritance.Minicab",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MusicDriver",
+            "request": "launch",
+            "mainClass": "Inheritance.MusicDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SimTest",
+            "request": "launch",
+            "mainClass": "Inheritance.SimTest",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Simdriver",
+            "request": "launch",
+            "mainClass": "Inheritance.Simdriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Spinch",
+            "request": "launch",
+            "mainClass": "Inheritance.Spinch",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Vahicletexi",
+            "request": "launch",
+            "mainClass": "Inheritance.Vahicletexi",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "VegDriver",
+            "request": "launch",
+            "mainClass": "Inheritance.VegDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "car1Driver",
+            "request": "launch",
+            "mainClass": "Inheritance.car1Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "VahicleDriver",
+            "request": "launch",
+            "mainClass": "Inheritance.hybridinheritance.VahicleDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "BookDriver",
+            "request": "launch",
+            "mainClass": "Interface.BookDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "I3",
+            "request": "launch",
+            "mainClass": "Interface.I3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Smartphone",
+            "request": "launch",
+            "mainClass": "Interface.Smartphone",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test(2)",
+            "request": "launch",
+            "mainClass": "Interface.Test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Laptop(1)",
+            "request": "launch",
+            "mainClass": "Laptop",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Driver",
+            "request": "launch",
+            "mainClass": "LinkedListDummy.Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program(1)",
+            "request": "launch",
+            "mainClass": "Map.Program",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(5)",
+            "request": "launch",
+            "mainClass": "Map.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(5)",
+            "request": "launch",
+            "mainClass": "Methods.basic.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(6)",
+            "request": "launch",
+            "mainClass": "Methods.basic.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(5)",
+            "request": "launch",
+            "mainClass": "Methods.basic.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(6)",
+            "request": "launch",
+            "mainClass": "Methods.inbuiltMethod.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(7)",
+            "request": "launch",
+            "mainClass": "Methods.inbuiltMethod.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(6)",
+            "request": "launch",
+            "mainClass": "Methods.inbuiltMethod.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(4)",
+            "request": "launch",
+            "mainClass": "Methods.inbuiltMethod.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(4)",
+            "request": "launch",
+            "mainClass": "Methods.inbuiltMethod.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(4)",
+            "request": "launch",
+            "mainClass": "Methods.inbuiltMethod.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Vehicle",
+            "request": "launch",
+            "mainClass": "Methods.nonstaticmethod.Vehicle",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Mobile",
+            "request": "launch",
+            "mainClass": "Mobile",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Mobileb",
+            "request": "launch",
+            "mainClass": "Mobileb",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Modulo",
+            "request": "launch",
+            "mainClass": "Modulo",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Multiplication2Array",
+            "request": "launch",
+            "mainClass": "Multiplication2Array",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MultiplicationArray1",
+            "request": "launch",
+            "mainClass": "MultiplicationArray1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MultiplicationArray3",
+            "request": "launch",
+            "mainClass": "MultiplicationArray3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Nano",
+            "request": "launch",
+            "mainClass": "Nano",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "NthTermOfFibonacci",
+            "request": "launch",
+            "mainClass": "NthTermOfFibonacci",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "AlternatePrimeNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.AlternatePrimeNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ArmStrongNumberInRange",
+            "request": "launch",
+            "mainClass": "NumberProgram.ArmStrongNumberInRange",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ArmstrongNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.ArmstrongNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Factorial",
+            "request": "launch",
+            "mainClass": "NumberProgram.Factorial",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "NthPalindromeNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.NthPalindromeNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "NthPrimeNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.NthPrimeNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PalindromeInRange",
+            "request": "launch",
+            "mainClass": "NumberProgram.PalindromeInRange",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PalindromeNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.PalindromeNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PerfectNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.PerfectNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PerfectNumberInRange",
+            "request": "launch",
+            "mainClass": "NumberProgram.PerfectNumberInRange",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrimeInRange",
+            "request": "launch",
+            "mainClass": "NumberProgram.PrimeInRange",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrimeNumber",
+            "request": "launch",
+            "mainClass": "NumberProgram.PrimeNumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrimePalindrome",
+            "request": "launch",
+            "mainClass": "NumberProgram.PrimePalindrome",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrimeRangeSumCount",
+            "request": "launch",
+            "mainClass": "NumberProgram.PrimeRangeSumCount",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SequenceDigit",
+            "request": "launch",
+            "mainClass": "NumberProgram.SequenceDigit",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Object",
+            "request": "launch",
+            "mainClass": "Object",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "bean",
+            "request": "launch",
+            "mainClass": "Object.bean",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Mobile(1)",
+            "request": "launch",
+            "mainClass": "Objectclass.Mobile",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pen",
+            "request": "launch",
+            "mainClass": "Objectclass.Pen",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pen1",
+            "request": "launch",
+            "mainClass": "Objectclass.Pen1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Person",
+            "request": "launch",
+            "mainClass": "Objectclass.Person",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Butterfly",
+            "request": "launch",
+            "mainClass": "Pattern.Butterfly",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Cross",
+            "request": "launch",
+            "mainClass": "Pattern.Cross",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Holio2",
+            "request": "launch",
+            "mainClass": "Pattern.Holio2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Hollo",
+            "request": "launch",
+            "mainClass": "Pattern.Hollo",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern1",
+            "request": "launch",
+            "mainClass": "Pattern.Level2.Pattern1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern2",
+            "request": "launch",
+            "mainClass": "Pattern.Level2.Pattern2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern3",
+            "request": "launch",
+            "mainClass": "Pattern.Level2.Pattern3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern4",
+            "request": "launch",
+            "mainClass": "Pattern.Level2.Pattern4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern5",
+            "request": "launch",
+            "mainClass": "Pattern.Level2.Pattern5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern6",
+            "request": "launch",
+            "mainClass": "Pattern.Level2.Pattern6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InvertedDecIncTriangle",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.InvertedDecIncTriangle",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InvertedNumTriangle",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.InvertedNumTriangle",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern1(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern2(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern3(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern4(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern5(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern6(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pattern7",
+            "request": "launch",
+            "mainClass": "Pattern.Level3.Pattern7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Butterfly(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level4.Butterfly",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Diamond",
+            "request": "launch",
+            "mainClass": "Pattern.Level4.Diamond",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "HalfDiamond",
+            "request": "launch",
+            "mainClass": "Pattern.Level4.HalfDiamond",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SandGlass",
+            "request": "launch",
+            "mainClass": "Pattern.Level4.SandGlass",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Diamond(1)",
+            "request": "launch",
+            "mainClass": "Pattern.Level5.Diamond",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Diamond2",
+            "request": "launch",
+            "mainClass": "Pattern.Level5.Diamond2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pyramid",
+            "request": "launch",
+            "mainClass": "Pattern.Level5.Pyramid",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pyramid2",
+            "request": "launch",
+            "mainClass": "Pattern.Level5.Pyramid2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "NumPyramid",
+            "request": "launch",
+            "mainClass": "Pattern.Level6.NumPyramid",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternA",
+            "request": "launch",
+            "mainClass": "Pattern.PatternA",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternB",
+            "request": "launch",
+            "mainClass": "Pattern.PatternB",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternC",
+            "request": "launch",
+            "mainClass": "Pattern.PatternC",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternD",
+            "request": "launch",
+            "mainClass": "Pattern.PatternD",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternE",
+            "request": "launch",
+            "mainClass": "Pattern.PatternE",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternF",
+            "request": "launch",
+            "mainClass": "Pattern.PatternF",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternG",
+            "request": "launch",
+            "mainClass": "Pattern.PatternG",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternH",
+            "request": "launch",
+            "mainClass": "Pattern.PatternH",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternI",
+            "request": "launch",
+            "mainClass": "Pattern.PatternI",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternJ",
+            "request": "launch",
+            "mainClass": "Pattern.PatternJ",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternK",
+            "request": "launch",
+            "mainClass": "Pattern.PatternK",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternL",
+            "request": "launch",
+            "mainClass": "Pattern.PatternL",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternM",
+            "request": "launch",
+            "mainClass": "Pattern.PatternM",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternN",
+            "request": "launch",
+            "mainClass": "Pattern.PatternN",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternO",
+            "request": "launch",
+            "mainClass": "Pattern.PatternO",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternP",
+            "request": "launch",
+            "mainClass": "Pattern.PatternP",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternQ",
+            "request": "launch",
+            "mainClass": "Pattern.PatternQ",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternR",
+            "request": "launch",
+            "mainClass": "Pattern.PatternR",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternS",
+            "request": "launch",
+            "mainClass": "Pattern.PatternS",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternT",
+            "request": "launch",
+            "mainClass": "Pattern.PatternT",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternU",
+            "request": "launch",
+            "mainClass": "Pattern.PatternU",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternV",
+            "request": "launch",
+            "mainClass": "Pattern.PatternV",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternW",
+            "request": "launch",
+            "mainClass": "Pattern.PatternW",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternX",
+            "request": "launch",
+            "mainClass": "Pattern.PatternX",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PatternY",
+            "request": "launch",
+            "mainClass": "Pattern.PatternY",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Plus",
+            "request": "launch",
+            "mainClass": "Pattern.Plus",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintCharacter",
+            "request": "launch",
+            "mainClass": "Pattern.PrintCharacter",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(7)",
+            "request": "launch",
+            "mainClass": "Pattern.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(8)",
+            "request": "launch",
+            "mainClass": "Pattern.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(7)",
+            "request": "launch",
+            "mainClass": "Pattern.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(5)",
+            "request": "launch",
+            "mainClass": "Pattern.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(5)",
+            "request": "launch",
+            "mainClass": "Pattern.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7(2)",
+            "request": "launch",
+            "mainClass": "Pattern.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ProgramMatrix",
+            "request": "launch",
+            "mainClass": "Pattern.ProgramMatrix",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Swastik",
+            "request": "launch",
+            "mainClass": "Pattern.Swastik",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Triangle",
+            "request": "launch",
+            "mainClass": "Pattern.Triangle",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "pattern2",
+            "request": "launch",
+            "mainClass": "Pattern.pattern2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "pattern3",
+            "request": "launch",
+            "mainClass": "Pattern.pattern3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "pattern4",
+            "request": "launch",
+            "mainClass": "Pattern.pattern4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "pattern7",
+            "request": "launch",
+            "mainClass": "Pattern.pattern7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "patternZ",
+            "request": "launch",
+            "mainClass": "Pattern.patternZ",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program5",
+            "request": "launch",
+            "mainClass": "Pattern.program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Driver(1)",
+            "request": "launch",
+            "mainClass": "Polymorphism.CompileTimePolymorphism.Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Fan",
+            "request": "launch",
+            "mainClass": "Polymorphism.CompileTimePolymorphism.Fan",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "TeacherDriver",
+            "request": "launch",
+            "mainClass": "Polymorphism.CompileTimePolymorphism.TeacherDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test(3)",
+            "request": "launch",
+            "mainClass": "Polymorphism.CompileTimePolymorphism.Test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "DriverAnimal",
+            "request": "launch",
+            "mainClass": "Polymorphism.DriverAnimal",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "C",
+            "request": "launch",
+            "mainClass": "Polymorphism.RuntimePlymorphism.C",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "TaskDriver",
+            "request": "launch",
+            "mainClass": "Polymorphism.RuntimePlymorphism.TaskDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "test",
+            "request": "launch",
+            "mainClass": "Polymorphism.test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Driver(2)",
+            "request": "launch",
+            "mainClass": "PracticsQuestion.Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(8)",
+            "request": "launch",
+            "mainClass": "Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(9)",
+            "request": "launch",
+            "mainClass": "Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(8)",
+            "request": "launch",
+            "mainClass": "Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(6)",
+            "request": "launch",
+            "mainClass": "Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Big",
+            "request": "launch",
+            "mainClass": "Recursion.Big",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountDigit",
+            "request": "launch",
+            "mainClass": "Recursion.CountDigit",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program(2)",
+            "request": "launch",
+            "mainClass": "Recursion.Program",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "getSum",
+            "request": "launch",
+            "mainClass": "Recursion.getSum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "getlcm",
+            "request": "launch",
+            "mainClass": "Recursion.getlcm",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "printTable",
+            "request": "launch",
+            "mainClass": "Recursion.printTable",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program2",
+            "request": "launch",
+            "mainClass": "Recursion.program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program3",
+            "request": "launch",
+            "mainClass": "Recursion.program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(9)",
+            "request": "launch",
+            "mainClass": "Recursion2.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(7)",
+            "request": "launch",
+            "mainClass": "Recursion2.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(5)",
+            "request": "launch",
+            "mainClass": "Recursion2.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(6)",
+            "request": "launch",
+            "mainClass": "Recursion2.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7(3)",
+            "request": "launch",
+            "mainClass": "Recursion2.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ReverseEachCol",
+            "request": "launch",
+            "mainClass": "ReverseEachCol",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ReverseEachRow",
+            "request": "launch",
+            "mainClass": "ReverseEachRow",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ReverseRow1",
+            "request": "launch",
+            "mainClass": "ReverseRow1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "AllNumericChar",
+            "request": "launch",
+            "mainClass": "STRING.AllNumericChar",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Anagram",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Anagram",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Anagram87",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Anagram87",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Pangram88",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Pangram88",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(9)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program10(2)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program10",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program11(2)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program11",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program12(2)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program12",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program13(1)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program13",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program14(1)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program14",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program15(1)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program15",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program16(1)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program16",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program17(1)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program17",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program18(1)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program18",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program19",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program19",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(10)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(10)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(8)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(6)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(7)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7(4)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program8(2)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program9(2)",
+            "request": "launch",
+            "mainClass": "STRING.Assignment.Program9",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CheckVowelConsonant",
+            "request": "launch",
+            "mainClass": "STRING.CheckVowelConsonant",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CompressionString",
+            "request": "launch",
+            "mainClass": "STRING.CompressionString",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountAllCharawithoutSpace",
+            "request": "launch",
+            "mainClass": "STRING.CountAllCharawithoutSpace",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountAllVowelstr",
+            "request": "launch",
+            "mainClass": "STRING.CountAllVowelstr",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CountAllcharaWithoutSpecialchar",
+            "request": "launch",
+            "mainClass": "STRING.CountAllcharaWithoutSpecialchar",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "DuplicateRem",
+            "request": "launch",
+            "mainClass": "STRING.DuplicateRem",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "GetFirstChar",
+            "request": "launch",
+            "mainClass": "STRING.GetFirstChar",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(10)",
+            "request": "launch",
+            "mainClass": "STRING.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(11)",
+            "request": "launch",
+            "mainClass": "STRING.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(11)",
+            "request": "launch",
+            "mainClass": "STRING.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program4(9)",
+            "request": "launch",
+            "mainClass": "STRING.Program4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(7)",
+            "request": "launch",
+            "mainClass": "STRING.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(8)",
+            "request": "launch",
+            "mainClass": "STRING.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7(5)",
+            "request": "launch",
+            "mainClass": "STRING.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program8(3)",
+            "request": "launch",
+            "mainClass": "STRING.Program8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program9(3)",
+            "request": "launch",
+            "mainClass": "STRING.Program9",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "ReverseString",
+            "request": "launch",
+            "mainClass": "STRING.ReverseString",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Split",
+            "request": "launch",
+            "mainClass": "STRING.Split",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SplitProgram1",
+            "request": "launch",
+            "mainClass": "STRING.SplitProgram1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SumofAllEvenNumeric",
+            "request": "launch",
+            "mainClass": "STRING.SumofAllEvenNumeric",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SumofAllnumericChar",
+            "request": "launch",
+            "mainClass": "STRING.SumofAllnumericChar",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Word1stCharVowelOrConsonant",
+            "request": "launch",
+            "mainClass": "STRING.Word1stCharVowelOrConsonant",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordCount",
+            "request": "launch",
+            "mainClass": "STRING.WordCount",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "freqOfeachchar",
+            "request": "launch",
+            "mainClass": "STRING.freqOfeachchar",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "getWordCount",
+            "request": "launch",
+            "mainClass": "STRING.getWordCount",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "isPelendromic",
+            "request": "launch",
+            "mainClass": "STRING.isPelendromic",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "isPelindromewithreverse",
+            "request": "launch",
+            "mainClass": "STRING.isPelindromewithreverse",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "missingnumber",
+            "request": "launch",
+            "mainClass": "STRING.missingnumber",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "printallAppiredexactlyonce",
+            "request": "launch",
+            "mainClass": "STRING.printallAppiredexactlyonce",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Sample1",
+            "request": "launch",
+            "mainClass": "Sample1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Sample2",
+            "request": "launch",
+            "mainClass": "Sample2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SearchElement",
+            "request": "launch",
+            "mainClass": "SearchElement",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SearchElement1",
+            "request": "launch",
+            "mainClass": "SearchElement1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Driver$ParentDriver",
+            "request": "launch",
+            "mainClass": "Shadowing.Driver$ParentDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearch",
+            "request": "launch",
+            "mainClass": "Sorting.BinarySearch",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearch2",
+            "request": "launch",
+            "mainClass": "Sorting.BinarySearch2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearchRecursion",
+            "request": "launch",
+            "mainClass": "Sorting.BinarySearchRecursion",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Bubble",
+            "request": "launch",
+            "mainClass": "Sorting.Bubble",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "HeapSort",
+            "request": "launch",
+            "mainClass": "Sorting.HeapSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "InsertionSort",
+            "request": "launch",
+            "mainClass": "Sorting.InsertionSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch(1)",
+            "request": "launch",
+            "mainClass": "Sorting.LinearSearch",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MergeSort2",
+            "request": "launch",
+            "mainClass": "Sorting.MergeSort2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "MergedSort",
+            "request": "launch",
+            "mainClass": "Sorting.MergedSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "QuickSort",
+            "request": "launch",
+            "mainClass": "Sorting.QuickSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "SelectionSort(1)",
+            "request": "launch",
+            "mainClass": "Sorting.SelectionSort",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "binSarchatPosition",
+            "request": "launch",
+            "mainClass": "Sorting.binSarchatPosition",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Compress",
+            "request": "launch",
+            "mainClass": "String2.Compress",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Expand",
+            "request": "launch",
+            "mainClass": "String2.Expand",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "GetWord",
+            "request": "launch",
+            "mainClass": "String2.GetWord",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "LargestWord",
+            "request": "launch",
+            "mainClass": "String2.LargestWord",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "PrintAllEvenSizeWord",
+            "request": "launch",
+            "mainClass": "String2.PrintAllEvenSizeWord",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "RandomWordReverse",
+            "request": "launch",
+            "mainClass": "String2.RandomWordReverse",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Substring",
+            "request": "launch",
+            "mainClass": "String2.Substring",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "UniqueWord",
+            "request": "launch",
+            "mainClass": "String2.UniqueWord",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordFrequency",
+            "request": "launch",
+            "mainClass": "String2.WordFrequency",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrint",
+            "request": "launch",
+            "mainClass": "String2.WordPrint",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrint2",
+            "request": "launch",
+            "mainClass": "String2.WordPrint2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrint3",
+            "request": "launch",
+            "mainClass": "String2.WordPrint3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrint5",
+            "request": "launch",
+            "mainClass": "String2.WordPrint5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrint6",
+            "request": "launch",
+            "mainClass": "String2.WordPrint6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrint7",
+            "request": "launch",
+            "mainClass": "String2.WordPrint7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrintB8",
+            "request": "launch",
+            "mainClass": "String2.WordPrintB8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "WordPrintB9",
+            "request": "launch",
+            "mainClass": "String2.WordPrintB9",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "wordPrint4",
+            "request": "launch",
+            "mainClass": "String2.wordPrint4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Anagram(1)",
+            "request": "launch",
+            "mainClass": "Stringclass.Anagram",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Anagram2",
+            "request": "launch",
+            "mainClass": "Stringclass.Anagram2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Dummy",
+            "request": "launch",
+            "mainClass": "Stringclass.Dummy",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test(4)",
+            "request": "launch",
+            "mainClass": "Stringclass.Test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test2(1)",
+            "request": "launch",
+            "mainClass": "Stringclass.Test2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test3",
+            "request": "launch",
+            "mainClass": "Stringclass.Test3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test4",
+            "request": "launch",
+            "mainClass": "Stringclass.Test4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Student(1)",
+            "request": "launch",
+            "mainClass": "Student",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Test2Driver",
+            "request": "launch",
+            "mainClass": "ThisKeyword.Test2Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "TestDriver",
+            "request": "launch",
+            "mainClass": "ThisKeyword.TestDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Transpose",
+            "request": "launch",
+            "mainClass": "Transpose",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "UserInputArmStrongNum",
+            "request": "launch",
+            "mainClass": "UserInputArmStrongNum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Fruit",
+            "request": "launch",
+            "mainClass": "Variables.Fruit",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Fruit2",
+            "request": "launch",
+            "mainClass": "Variables.Fruit2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Fruit2Driver",
+            "request": "launch",
+            "mainClass": "Variables.Fruit2Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "FruitDriver(1)",
+            "request": "launch",
+            "mainClass": "Variables.FruitDriver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(11)",
+            "request": "launch",
+            "mainClass": "Variables.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program10(3)",
+            "request": "launch",
+            "mainClass": "Variables.Program10",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(12)",
+            "request": "launch",
+            "mainClass": "Variables.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program5(8)",
+            "request": "launch",
+            "mainClass": "Variables.Program5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program6(9)",
+            "request": "launch",
+            "mainClass": "Variables.Program6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program7(6)",
+            "request": "launch",
+            "mainClass": "Variables.Program7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program8(4)",
+            "request": "launch",
+            "mainClass": "Variables.Program8",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program9(4)",
+            "request": "launch",
+            "mainClass": "Variables.Program9",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo1",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo2(1)",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo3(1)",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo4",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo4",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo5",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo5",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo6",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo6",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Demo7",
+            "request": "launch",
+            "mainClass": "Wrapper.Demo7",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program(1)",
+            "request": "launch",
+            "mainClass": "Wrapper.program",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program1",
+            "request": "launch",
+            "mainClass": "Wrapper.program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "program2(1)",
+            "request": "launch",
+            "mainClass": "Wrapper.program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "classloading",
+            "request": "launch",
+            "mainClass": "classloading",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "examplelader",
+            "request": "launch",
+            "mainClass": "examplelader",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "exampleloop",
+            "request": "launch",
+            "mainClass": "exampleloop",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Car1Driver",
+            "request": "launch",
+            "mainClass": "hasARelationship.Car1Driver",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "CarDrive",
+            "request": "launch",
+            "mainClass": "hasARelationship.CarDrive",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Humantrail",
+            "request": "launch",
+            "mainClass": "hasARelationship.Humantrail",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Dog",
+            "request": "launch",
+            "mainClass": "hasARelationship.Inheritance.Dog",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "LgTv",
+            "request": "launch",
+            "mainClass": "hasARelationship.Inheritance.LgTv",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Mango",
+            "request": "launch",
+            "mainClass": "hasARelationship.Inheritance.Mango",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "hello",
+            "request": "launch",
+            "mainClass": "hello",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "isinteger",
+            "request": "launch",
+            "mainClass": "isinteger",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "jerry",
+            "request": "launch",
+            "mainClass": "jerry",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "localvariable",
+            "request": "launch",
+            "mainClass": "localvariable",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "myprogram(1)",
+            "request": "launch",
+            "mainClass": "myprogram",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "oopstatic",
+            "request": "launch",
+            "mainClass": "oopstatic",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "oopstaticvar",
+            "request": "launch",
+            "mainClass": "oopstaticvar",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(12)",
+            "request": "launch",
+            "mainClass": "practiceArray.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(13)",
+            "request": "launch",
+            "mainClass": "practiceArray.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program3(12)",
+            "request": "launch",
+            "mainClass": "practiceArray.Program3",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "returnsum",
+            "request": "launch",
+            "mainClass": "returnsum",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program1(13)",
+            "request": "launch",
+            "mainClass": "substring.Program1",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "Program2(14)",
+            "request": "launch",
+            "mainClass": "substring.Program2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "test(1)",
+            "request": "launch",
+            "mainClass": "test",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "test2",
+            "request": "launch",
+            "mainClass": "test2",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "tommy",
+            "request": "launch",
+            "mainClass": "tommy",
+            "projectName": "core_java_499375c8"
+        },
+        {
+            "type": "java",
+            "name": "typecast",
+            "request": "launch",
+            "mainClass": "typecast",
+            "projectName": "core_java_499375c8"
+        }
+    ]
+}

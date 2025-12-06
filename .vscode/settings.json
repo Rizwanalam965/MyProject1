@@ -1,5 +1,6 @@
 {
     "cSpell.words": [
         "getpelindrome"
-    ]
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
 }

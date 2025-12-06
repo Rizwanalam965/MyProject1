@@ -14,7 +14,7 @@ public class binSarchatPosition {
     public static int  binSarch(int [] a ,int start, int end,  int element)
     {
 
-        if (start<end)
+        if (start<=end)
         {
 
             int mid=start+(end-start)/2;

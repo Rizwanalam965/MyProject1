@@ -19,7 +19,6 @@ public class Anagram87 {
         }
         return true;
     }
-
     public static int[] getFrequency(String s) {
         int[] freq = new int[26];
         for (char c : s.toCharArray()) {
@@ -30,6 +29,5 @@ public class Anagram87 {
             }
         }
         return freq;
-
     }
 }

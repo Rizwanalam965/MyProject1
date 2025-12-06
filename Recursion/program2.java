@@ -12,5 +12,4 @@ public class program2 {
             printNum(n+1);
         }
     }
-    
 }
